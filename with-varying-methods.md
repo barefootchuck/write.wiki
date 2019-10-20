@@ -3,7 +3,7 @@
 pc RTF. saved in dropbox for backup and ease of viewing. 
 
 
-### Working with an Editor
+### working with an Editor
 
 For one to write a book, an editor is necessary. By following an established guideline like in a job for example, there are fancy thiings I may want to try but cannot because I was told this is the way of doing things. 
 
