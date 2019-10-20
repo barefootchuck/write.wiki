@@ -1,5 +1,19 @@
 ### TOC
- - break time studying/playing - vocabulary - visualize - write book
+- manga of words - books of ...  - break time studying/playing - vocabulary - visualize
+
+
+### manga of words, aka "Journey of Pan" (tbd)
+
+kinda stuck... 
+
+### books of...
+cool, disgust, funny, blahblah
+
+these are actual diaries of thoughts or personal experience. shuld be as raw as possible. 
+
+this can double as reference book (which I should transfer data from existing word docs while backing up the originals, noting what has been BU and what hasn't; simplfying process while publishing this notebook)
+
+future... well we will see, keep it free for now. 
 
 ### break time studying/playing
 
@@ -39,7 +53,4 @@ BRAINSTORMING
 
 I tend to think in my own voice, but try thinking as if seeing words in front of me. Trying to remember a tongue twister by sounding it out is easier than trying to visualize. But perhaps visualize it will help me write faster.
 
-### write book
-
-just offline writing. saved in dropbox for backup and ease of viewing. 
 
