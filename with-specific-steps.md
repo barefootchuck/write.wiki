@@ -8,9 +8,5 @@
 
 ### visualize 
 
-I tend to think in my own voice, but try thinking as if seeing words in front of me. 
-
-see here:
-trying to remember a tongue twister by sounding it out
-vs
+I tend to think in my own voice, but try thinking as if seeing words in front of me. Trying to remember a tongue twister by sounding it out is easier than trying to visualize. But perhaps visualize it will help me write faster.
 
