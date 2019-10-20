@@ -23,7 +23,7 @@ As my daily conversation has now pose no issue (except some issue with listening
 ----> 
 
 * Building up vocabulary in ways that it would foster connection between words. 
-* practice with known words for spelling. (as of now I'm reading in my mind of what I write, but if I could move the process from verbal to visual, it'd be must faster). -> instead of writing them on the keyboard, try copying words on paper.
+* practice with known words for spelling. (as of now I'm reading in my mind of what I write, but if I could move the process from verbal to visual, it'd be must faster). ---> instead of writing them on the keyboard, try copying words on paper.
 
 
 ### The solutions to non-critical problems
@@ -35,6 +35,6 @@ As my daily conversation has now pose no issue (except some issue with listening
 ----> 
 
 * reciting parts of book I like (it was fun)
-*copying parts of book I like (well.. let see maybe.) but instead of straight up copying, perhaps more advance level I could copy the ideas behind and then formula in my own words like Benjhan Franklin did - read, reproduce, compare; or using high school teacher Mr. Li's method - read, pause and recall. 
+* copying parts of book I like (well.. let see maybe.) but instead of straight up copying, perhaps more advance level I could copy the ideas behind and then formula in my own words like Benjhan Franklin did - read, reproduce, compare; or using high school teacher Mr. Li's method - read, pause and recall. 
 * read using visual clues instead of verbal (this gets tiring overtime but like building up a new muscle, it will take some time and dedication; try to hum something verbally distracting while working strictly on the visual.)
 * read different kind of books or use the therauses (thesaurus)
