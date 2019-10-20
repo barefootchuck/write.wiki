@@ -15,6 +15,8 @@ this can double as reference book (which I should transfer data from existing wo
 
 future... well we will see, keep it free for now. 
 
+has both images and texts.
+
 ### break time studying/playing
 
 * eating at 11 am, small lunch. Go home at 4 for dinner. 
