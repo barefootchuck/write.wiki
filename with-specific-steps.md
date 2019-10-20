@@ -1,1 +1,16 @@
-s
+### vocabulary
+
+* excel, column 1 = words, column 2 = level of familiarity (transparent color)
+* keep all in text file is easy to view, but since never randomized, or ordered by sense of familiarity, I don't know if I actually knew the word or not.
+
+===> how to test that I knew these words?? Maybe write using these words only? Group similar / dissimilar words together? Perhaps best done by using existing exams.
+
+
+### visualize 
+
+I tend to think in my own voice, but try thinking as if seeing words in front of me. 
+
+see here:
+trying to remember a tongue twister by sounding it out
+vs
+
