@@ -6,7 +6,8 @@
 * eating at 11 am, small lunch. Go home at 4 for dinner. 
 * walking on treadmill and reading/studying cards. 10 mins for each morning, before noon, afternoon, after work = 40 min about 2 miles
 * lunch is disrupting so maybe just play some honkai relax a bit. read some news or jokes etc. 
-* feeling more energy for lunch? maybe something like copying words or passage from books, or practice handwriting.  
+* feeling more energetic for lunch? maybe something like copying words or passage from books, or practice handwriting. 
+
 
 BRAINSTORMING
 
