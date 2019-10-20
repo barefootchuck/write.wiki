@@ -5,6 +5,7 @@
 
 ===> how to test that I knew these words?? Maybe write using these words only? Group similar / dissimilar words together? Perhaps best done by using existing exams.
 
+* small dictionary or thesaurus to read. like 新华字典
 
 ### visualize 
 
