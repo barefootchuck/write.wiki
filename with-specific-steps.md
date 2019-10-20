@@ -1,3 +1,8 @@
+## TOC
+vocabulary
+visualize 
+write book
+
 ### vocabulary
 
 CURRENT METHOD
@@ -19,4 +24,10 @@ BRAINSTORMING
 ### visualize 
 
 I tend to think in my own voice, but try thinking as if seeing words in front of me. Trying to remember a tongue twister by sounding it out is easier than trying to visualize. But perhaps visualize it will help me write faster.
+
+### write book
+
+CURRENT METHOD
+
+just offline writing. saved in dropbox for backup and ease of viewing. 
 
