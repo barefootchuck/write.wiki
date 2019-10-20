@@ -1,5 +1,5 @@
 ## TOC
-vocabulary   -   visualize   -   write book   -   x   -   
+vocabulary - visualize - write book - 
 
 ### vocabulary
 
