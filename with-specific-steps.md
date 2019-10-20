@@ -1,8 +1,10 @@
 ### vocabulary
 
 CURRENT METHOD
-copy words --> flash card app
-https://www.reddit.com/r/apple/comments/bne2wn/i_made_a_flashcard_app_for_beautiful_geniuses/
+1. copy words --> icloud
+2. icloud -> PC for backup
+3. iphone photos to Omen [flash card app](https://www.reddit.com/r/apple/comments/bne2wn/i_made_a_flashcard_app_for_beautiful_geniuses/) 
+
 
 * excel, column 1 = words, column 2 = level of familiarity (transparent color)
 * keep all in text file is easy to view, but since never randomized, or ordered by sense of familiarity, I don't know if I actually knew the word or not.
