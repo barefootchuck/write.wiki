@@ -1,9 +1,20 @@
 ### TOC
-vocabulary - visualize - write book - 
+ - break time studying - vocabulary - visualize - write book
+
+### break time studying
+
+* eating at 11 am, small lunch. Go home at 4 for dinner. 
+* walking on treadmill and reading/studying cards. 10 mins for each morning, before noon, afternoon, after work = 40 min about 2 miles
+
+BRAINSTORMING
+
+* work area too small and unable to focus
+* eat out is $$$ 
+* eat at desk, unable to focus, might get interrupted
+
 
 ### vocabulary
 
-CURRENT METHOD
 1. new words --> icloud
 2. icloud -> PC for backup
 3. iphone photos to Omen [flash card app](https://www.reddit.com/r/apple/comments/bne2wn/i_made_a_flashcard_app_for_beautiful_geniuses/) 
@@ -21,11 +32,11 @@ BRAINSTORMING
 
 ### visualize 
 
+BRAINSTORMING
+
 I tend to think in my own voice, but try thinking as if seeing words in front of me. Trying to remember a tongue twister by sounding it out is easier than trying to visualize. But perhaps visualize it will help me write faster.
 
 ### write book
-
-CURRENT METHOD
 
 just offline writing. saved in dropbox for backup and ease of viewing. 
 
