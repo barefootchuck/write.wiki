@@ -1,6 +1,7 @@
 ### working offline
 
-current method
+pc RTF. saved in dropbox for backup and ease of viewing. 
+
 
 ### Working with an Editor
 
