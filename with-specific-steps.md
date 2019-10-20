@@ -49,7 +49,7 @@ BRAINSTORMING
 
 ### visualize 
 
-BRAINSTORMING
+I seem to recall various words faster without sounding it out but just trying to visualize. 
 
 I tend to think in my own voice, but try thinking as if seeing words in front of me. Trying to remember a tongue twister by sounding it out is easier than trying to visualize. But perhaps visualize it will help me write faster.
 
