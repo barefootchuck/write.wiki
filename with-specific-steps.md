@@ -1,5 +1,9 @@
 ### TOC
-manga of words - books of ...  - break time studying/playing - vocabulary - visualize
+* manga of words
+* books of ...
+* break time studying/playing
+* vocabulary
+* visualize
 
 
 ### manga of words, aka "Journey of Pan" (tbd)
