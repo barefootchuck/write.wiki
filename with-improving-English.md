@@ -12,7 +12,7 @@ As my daily conversation has now pose no issue (except some issue with listening
 * reading speed
 * memorization and recall 
 * repetitive words/phrases
-* unfamiliarity with words resulting in hesitation of getting it rght the first time. (e.g. the word **unfamiliarity ** took me sometime to write down; the word **hesitate ** gave me a pause and the feeling of trying to get the word right the first tme is much stronger than getting other simpler words right like "rhgt" or "tme" )　－－－－＞although thi could help me pause and think about what I write. its a double edged sowrd. 
+* unfamiliarity with words resulting in hesitation of getting it rght the first time. (e.g. the word **unfamiliarity** took me sometime to write down; the word **hesitate** gave me a pause and the feeling of trying to get the word right the first tme is much stronger than getting other simpler words right like "rhgt" or "tme" )　－－－－＞although thi could help me pause and think about what I write. its a double edged sowrd. 
 * misspelling/inability to spell simple words like synamous (synonymous) causes me to slow down a ton in writing... 
 
 ### The solutions to critical problems
