@@ -50,6 +50,13 @@ BRAINSTORMING
 3. iphone photos to Omen [flash card app](https://www.reddit.com/r/apple/comments/bne2wn/i_made_a_flashcard_app_for_beautiful_geniuses/) 
 4. Edit PC backup with whether on Omen app or not. 
 
+Next step - test my vocabulary proficiency in general, and then study vocab from a certain grade level 
+
+OR
+
+study vocab from relative field that I'm trying to write novels on. 
+
+
 BRAINSTORMING
 
 * excel, column 1 = words, column 2 = level of familiarity (transparent color)
