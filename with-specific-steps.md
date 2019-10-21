@@ -6,6 +6,13 @@
 
 kinda stuck... 
 
+after reading about [what to do after finishing a book](https://thewritepractice.com/after-book/), it is clear to me now, the process should be:
+
+* finish writing the whole book first - <--- the recordkeeping process, should be automated.
+* read through for structural changes - <--- the self review process, should track what mistakes I made. 
+* change and write second draft - <---- the self correction process, cut sections out, glue them here, rearrange etc. 
+* proceed with name
+
 ### books of...
 cool, disgust, funny, blahblah
 
