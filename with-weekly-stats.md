@@ -4,6 +4,7 @@
 * break time studying/playing
 * vocabulary
 * visualize
+* carls junior
 
 
 ### manga of words, aka "Journey of Pan" (tbd)
