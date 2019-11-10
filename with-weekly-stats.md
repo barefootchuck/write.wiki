@@ -9,7 +9,7 @@
 
 ### manga of words, aka "Journey of Pan" (tbd)
 
-kinda stuck... 
+finished chp 1, now do chap 2
 
 after reading about [what to do after finishing a book](https://thewritepractice.com/after-book/), it is clear to me now, the process should be:
 
@@ -21,7 +21,9 @@ after reading about [what to do after finishing a book](https://thewritepractice
 ### books of...
 cool, disgust, funny, blahblah
 
-these are actual diaries of thoughts or personal experience. shuld be as raw as possible. 
+why not publish it in the form of a diary. or four panel manga. 
+
+these are actual diaries of thoughts or personal experience. should be as raw as possible. 
 
 this can double as reference book (which I should transfer data from existing word docs while backing up the originals, noting what has been BU and what hasn't; simplfying process while publishing this notebook)
 
