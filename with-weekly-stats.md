@@ -45,6 +45,7 @@ BRAINSTORMING
 
 ### vocabulary
 
+0. still in the process of remembering all these words I collected over the years.
 1. new words --> icloud
 2. icloud -> PC for backup
 3. iphone photos to Omen [flash card app](https://www.reddit.com/r/apple/comments/bne2wn/i_made_a_flashcard_app_for_beautiful_geniuses/) 
