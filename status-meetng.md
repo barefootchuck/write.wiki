@@ -1,10 +1,5 @@
-### TOC
-* manga of words
-* books of ...
-* break time studying/playing
-* vocabulary
-* visualize
-* carls junior
+### quick guide
+
 
 
 ### manga of words, aka "Journey of Pan" (tbd)
