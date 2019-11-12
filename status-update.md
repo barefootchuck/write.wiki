@@ -1,13 +1,7 @@
 ### quick guide
 
 * look for permanent CSP replacement
-* journey of pan - chp 2
 * books of... - need actual steps of whats next
-
-### manga of words, aka "Journey of Pan" (tbd)
-
-finished chp 1, now do chap 2
-
 
 ### books of...
 cool, disgust, funny, blahblah
