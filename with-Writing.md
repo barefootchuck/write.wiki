@@ -1,6 +1,13 @@
+### new ideas
+
+it's always fun to come up with new ideas and it's ALWAYS a hassle trying to organize them. So, u know what, Screw the organization. the litter just kept piling up, I will now ignore organizing! 
+
+only organize the work that will actually go out. 
+
 ### working offline
 
 pc RTF. saved in dropbox for backup and ease of viewing. 
+
 
 
 ### working with an Editor
