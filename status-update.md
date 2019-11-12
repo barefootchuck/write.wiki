@@ -55,6 +55,8 @@ BRAINSTORMING
 
 ### visualize 
 
+how to read it without sounding off word? its by sounding off the words. but here is the tricky part, I would limit myself from sounding off just two or three words and force myself to move on. it seems to work pretty well with Penguin Hwy. and to force myself to not comprehend event. 
+
 I seem to recall various words faster without sounding it out but just trying to visualize. 
 
 I tend to think in my own voice, but try thinking as if seeing words in front of me. Trying to remember a tongue twister by sounding it out is easier than trying to visualize. But perhaps visualize it will help me write faster.
